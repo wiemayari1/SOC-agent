@@ -407,5 +407,3 @@ Le plan détaillé jour par jour (21 jours) est dans **`GUIDE_DE_TRAVAIL.md`**. 
 | 8. Traçabilité et interface | Jours 17-18 | SQLite, rapports, **interface web** | captures |
 | 9. **Brancher votre Wazuh** | à partir du jour 12, avant le jour 19 | **section 10** de ce README | `wazuh-check` + captures du bandeau « Wazuh connecté » |
 | 10. Valider, rédiger, répéter | Jours 19-21 | tableau « critères → preuves », rapport, démo | `docs/QUESTIONS_SOUTENANCE.md` |
-
-**Règle d'or** : gardez toujours `serve --demo` comme plan de secours le jour de la soutenance.
