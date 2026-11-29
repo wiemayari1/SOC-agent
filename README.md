@@ -1,4 +1,4 @@
-# 🛡️ Agent SOC autonome — IA agentique
+# Agent SOC autonome — IA agentique
 
 Un **agent SOC** qui surveille un Wazuh (ou des journaux simulés), **détecte, investigue, décide et répond** sur 4 scénarios
 d'attaque, avec un **raisonnement d'agent explicable** (croyances révisées après chaque observation) et une **autonomie contrôlée**
@@ -10,11 +10,20 @@ d'attaque, avec un **raisonnement d'agent explicable** (croyances révisées apr
 
 ## Sommaire
 
-1. [Ce que fait le projet](#1-ce-que-fait-le-projet) · 2. [Prérequis](#2-prérequis) · 3. [Installation](#3-installation) ·
-4. [Démarrage rapide](#4-démarrage-rapide-démonstration) · 5. [L'interface web](#5-linterface-web) · 6. [Toutes les commandes](#6-toutes-les-commandes) ·
-7. [Arborescence](#7-arborescence--que-contient-chaque-dossier-et-chaque-fichier) · 8. [Comment ça marche](#8-comment-ça-marche) ·
-9. [Configuration](#9-configuration-et-personnalisation) · 10. [**Wazuh : installation et mode réel**](#10-wazuh--installation-et-surveillance-en-continu) ·
-11. [Tests](#11-tests) · 12. [Dépannage](#12-dépannage) · 13. [Sécurité et limites](#13-sécurité-et-limites) · 14. [Les démarches](#14-les-démarches-de-zéro-à-la-soutenance)
+1. [Ce que fait le projet](#1-ce-que-fait-le-projet) 
+2. [Prérequis](#2-prérequis)
+3. [Installation](#3-installation) ·
+4. [Démarrage rapide](#4-démarrage-rapide-démonstration)
+5. [L'interface web](#5-linterface-web)
+6. [Toutes les commandes](#6-toutes-les-commandes) ·
+7. [Arborescence](#7-arborescence--que-contient-chaque-dossier-et-chaque-fichier)
+8. [Comment ça marche](#8-comment-ça-marche) ·
+9. [Configuration](#9-configuration-et-personnalisation)
+10. [**Wazuh : installation et mode réel**](#10-wazuh--installation-et-surveillance-en-continu) ·
+11. [Tests](#11-tests)
+12. [Dépannage](#12-dépannage)
+13. [Sécurité et limites](#13-sécurité-et-limites)
+14. [Les démarches](#14-les-démarches-de-zéro-à-la-soutenance)
 
 ---
 
